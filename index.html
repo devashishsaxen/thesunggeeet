@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sunggeet — Coming Soon</title>
+
+  <!-- Open Graph for nice link preview -->
+  <meta property="og:title" content="Sunggeet — Coming Soon" />
+  <meta property="og:description" content="Elevate the ambience with our curated selection of singers. Sunggeet is coming soon." />
+  <!-- Replace cover.jpg filename if you name it differently -->
+  <meta property="og:image" content="cover.jpg" />
+  <meta name="theme-color" content="#cfeaf6" />
+
+  <style>
+    :root {
+      --accent: #0B5676;
+      --accent-2: #9fd1f0;
+      --glass: rgba(255,255,255,0.75);
+      --bg-trans: rgba(0,0,0,0.25);
+      --rounded: 14px;
+      --maxw: 980px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html,body { height: 100%; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color: #042434; }
+
+    /* background cover */
+    .bg {
+      background: linear-gradient(180deg, rgba(255,255,255,0.25), rgba(255,255,255,0.15)),
+                  url('cover.jpg') center/cover no-repeat;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 40px 20px;
+    }
+
+    .card {
+      width: min(92%, var(--maxw));
+      background: rgba(255,255,255,0.85);
+      border-radius: 18px;
+      box-shadow: 0 12px 30px rgba(3,22,30,0.18);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 24px;
+      align-items: center;
+      backdrop-filter: blur(6px);
+    }
+
+    /* logo */
+    .logo-wrap {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .logo {
+      width: 110px;
+      height: 110px;
+      border-radius: 14px;
+      overflow: hidden;
+      display:inline-grid;
+      place-items:center;
+      background: linear-gradient(180deg,var(--accent-2),#e4f7ff);
+      padding: 8px;
+      box-shadow: inset 0 -6px 14px rgba(0,0,0,0.06), 0 6px 18px rgba(5,34,44,0.08);
+    }
+    .logo img { width:100%; height:100%; object-fit:cover; display:block; }
+
+    /* text */
+    .txt h1 {
+      font-size: clamp(24px, 3.6vw, 44px);
+      letter-spacing: -0.02em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .txt p.lead {
+      color: #0b3a46;
+      opacity: 0.9;
+      margin-bottom: 18px;
+      font-size: 16px;
+    }
+
+    /* actions */
+    .actions {
+      display:flex;
+      gap:12px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+    .btn {
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      text-decoration:none;
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight:600;
+      box-shadow: 0 8px 18px rgba(11,86,118,0.18);
+      transition: transform .12s ease, box-shadow .12s ease;
+    }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 18px 30px rgba(11,86,118,0.18); }
+
+    .btn.outline {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid rgba(5,34,44,0.06);
+      box-shadow:none;
+      font-weight:600;
+    }
+
+    .small {
+      font-size: 13px;
+      color: #04333b;
+      opacity:0.9;
+    }
+
+    /* footer / bottom hint */
+    .foot {
+      margin-top:14px;
+      font-size:13px;
+      color:#06323a;
+      opacity:0.85;
+    }
+
+    /* mobile layout tweak */
+    @media (max-width:720px){
+      .card { grid-template-columns: 1fr; text-align:center; padding:28px; }
+      .logo-wrap { order:-1; margin-bottom:6px; }
+      .actions { justify-content:center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg" role="img" aria-label="Sunggeet cover">
+    <main class="card" role="main" aria-labelledby="sunggeet-title">
+
+      <div class="logo-wrap" aria-hidden="false">
+        <!-- Put your mic logo image filename here (example: mic-logo.jpg) -->
+        <div class="logo">
+          <img src="mic-logo.jpg" alt="Sunggeet logo (microphone)" />
+        </div>
+      </div>
+
+      <div class="txt">
+        <h1 id="sunggeet-title">SUNGGEET — Coming Soon</h1>
+        <p class="lead">Elevate the ambience with our curated selection of singers. We'll be live soon — follow us for updates and booking inquiries.</p>
+
+        <div class="actions">
+          <!-- Instagram CTA -->
+          <a class="btn" href="https://www.instagram.com/thesunggeet" target="_blank" rel="noopener noreferrer">
+            <!-- Small SVG Instagram icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12" cy="12" r="3.2" stroke="white" stroke-width="1.2"/>
+              <circle cx="17.6" cy="6.4" r=".6" fill="white"/>
+            </svg>
+            Reach us on Instagram
+          </a>
+
+          <!-- optional email or small contact (outline) -->
+          <a class="btn outline" href="tel:+919811109560">
+  Call: +91 98111 09560
+</a>
+        </div>
+
+        <div class="foot">
+          <span class="small">Want to collaborate or book a singer? DM us on Instagram — <a href="https://www.instagram.com/thesunggeet" target="_blank" rel="noopener noreferrer">@thesunggeet</a>.</span>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>
